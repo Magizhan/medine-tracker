@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Eye drop bottle icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,28 L54,28 C56.2,28 58,29.8 58,32 L58,38 L50,38 L50,32 C50,29.8 51.8,28 54,28 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M46,38 L62,38 L62,42 C62,43.1 61.1,44 60,44 L48,44 C46.9,44 46,43.1 46,42 L46,38 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,44 L60,44 L60,68 C60,71.3 57.3,74 54,74 C50.7,74 48,71.3 48,68 L48,44 Z"/>
+    <!-- Drop -->
+    <path
+        android:fillColor="#B2DFDB"
+        android:pathData="M54,76 L52,80 C52,81.1 52.9,82 54,82 C55.1,82 56,81.1 56,80 L54,76 Z"/>
+</vector>
